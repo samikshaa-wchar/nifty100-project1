@@ -1,0 +1,7 @@
+file,rule,severity,issue
+cashflow.xlsx,DQ-03,WARNING,8 null values
+companies.xlsx,DQ-03,WARNING,9 null values
+documents.xlsx,DQ-03,WARNING,52 null values
+financial_ratios.xlsx,DQ-03,WARNING,170 null values
+profitandloss.xlsx,DQ-03,WARNING,231 null values
+prosandcons.xlsx,DQ-03,WARNING,6 null values
