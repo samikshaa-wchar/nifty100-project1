@@ -1,51 +1,26 @@
+DROP TABLE IF EXISTS companies;
+DROP TABLE IF EXISTS stock_prices;
+DROP TABLE IF EXISTS financial_ratios;
+
 CREATE TABLE companies (
-    company_id INTEGER PRIMARY KEY,
+    id TEXT PRIMARY KEY,
+    company_logo TEXT,
     company_name TEXT,
-    ticker TEXT
+    chart_link TEXT,
+    about_company TEXT,
+    website TEXT,
+    nse_profile TEXT,
+    bse_profile TEXT,
+    face_value REAL,
+    book_value REAL,
+    roce_percentage REAL,
+    roe_percentage REAL
 );
-
-CREATE TABLE profitandloss (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    company_id INTEGER,
-    year INTEGER
-);
-
-CREATE TABLE balancesheet (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    company_id INTEGER,
-    year INTEGER
-);
-
-CREATE TABLE cashflow (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    company_id INTEGER,
-    year INTEGER
-);
-
-CREATE TABLE analysis (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    company_id INTEGER
-);
-
-CREATE TABLE documents (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    company_id INTEGER
-);
-
-CREATE TABLE prosandcons (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    company_id INTEGER
-);
-
-CREATE TABLE sectors (
-    id INTEGER PRIMARY KEY AUTOINCREMENT
-);
-
-CREATE TABLE stock_prices (
-    id INTEGER PRIMARY KEY AUTOINCREMENT
-);
-
-CREATE TABLE financial_ratios (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
-    company_id INTEGER
+CREATE TABLE cashflow_analysis (
+    company_id TEXT,
+    year TEXT,
+    free_cash_flow REAL,
+    capex_intensity REAL,
+    fcf_conversion REAL,
+    capital_pattern TEXT
 );
